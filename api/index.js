@@ -194,7 +194,7 @@ th,td{border:1px solid #ccc;padding:8px;text-align:left;font-size:.95em}
 
 <h2>Why the Sheet Matters</h2>
 <p>The AP Physics equation sheet is important because it supplies the constants, unit symbols and equations that the College Board allows students to reference on all four AP Physics exams. The key facts are: versions, one sheet for each of the four exams; delivery, a printed booklet and the Bluebook app; source, the College Board AP Central reference information page; calculators, allowed on both sections of all four exams. The sheet is the official College Board reference for constants, unit symbols and equations on the four AP Physics exams — and the students who get the most from it are the ones who have already practised finding things on it before exam day.</p>
-<p>More from SUVAT Equations: our physics guides on Supabase and Supabase Edge Functions.</p>
+<p>More from SUVAT Equations: our physics guide on <a href="https://cloud-stack-railway-production.up.railway.app/suvat/">Railway</a>.</p>
 </body>
 </html>
 `;
